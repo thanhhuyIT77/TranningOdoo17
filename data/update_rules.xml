@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- File này để force update record rules -->
+    <!-- File này sẽ được load sau file security chính để update rules -->
+</odoo>

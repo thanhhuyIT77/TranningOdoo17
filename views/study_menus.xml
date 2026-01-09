@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem
+        id="menu_project_study_parent"
+        name="Project Study"
+        parent="project.menu_main_pm"
+        sequence="50"/>
+
+    <menuitem
+        id="menu_project_study_child"
+        name="Study"
+        parent="menu_project_study_parent"
+        action="project_study_action"
+        sequence="10"/>
+</odoo>

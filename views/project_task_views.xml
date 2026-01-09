@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_task_graph_inherit" model="ir.ui.view">
+        <field name="name">project.task.graph.inherit</field>
+        <field name="model">project.task</field>
+        <field name="inherit_id" ref="project.view_project_task_graph"/>
+        <field name="arch" type="xml">
+            <xpath expr="//graph" position="replace">
+                <graph string="Task được giao cho từng user" type="bar">
+                    <field name="user_ids" type="row"/>
+                    <field name="id" type="measure"/>
+                </graph>
+            </xpath>
+        </field>
+    </record>
+</odoo>
